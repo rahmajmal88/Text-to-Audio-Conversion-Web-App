@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistant Vocal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <h1>Assistant Vocal</h1>
+    <form method="POST">
+        <!-- Zone pour entrer le texte à convertir en audio -->
+        <textarea name="text" placeholder="Entrez votre texte ici..." rows="4" cols="50"></textarea><br>
+
+        <!-- Liste déroulante pour choisir une voix -->
+        <label for="voice_id">Choisissez une voix :</label>
+        <select name="voice_id">
+            {% for index, voice in voices %}
+            <option value="{{ index }}">{{ voice }}</option>
+            {% endfor %}
+        </select><br>
+
+        <!-- Bouton pour soumettre le formulaire -->
+        <button type="submit">Convertir en audio</button>
+    </form>
+
+    <!-- Afficher un message de confirmation -->
+    <p>{{ message }}</p>
+</body>
+</html>

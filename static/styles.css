@@ -1,0 +1,116 @@
+/* Couleurs principales */
+:root {
+    --primary-color: #00d4ff; /* Bleu néon futuriste */
+    --secondary-color: #ffffff; /* Blanc pur */
+    --background-color: #0a0e27; /* Bleu nuit pour un effet immersif */
+    --highlight-color: #14ffec; /* Vert néon pour les accents */
+}
+
+/* Style général de la page */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: var(--background-color);
+    color: var(--secondary-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* Titre principal */
+h1 {
+    font-size: 3rem;
+    color: var(--primary-color);
+    text-shadow: 0 0 20px var(--primary-color), 0 0 40px var(--highlight-color);
+    margin-bottom: 1.5rem;
+}
+
+/* Formulaire */
+form {
+    background: linear-gradient(145deg, #0b112f, #161b48);
+    box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.5), inset 0px 0px 15px var(--highlight-color);
+    border-radius: 15px;
+    padding: 20px;
+    width: 90%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Zone de texte */
+textarea {
+    width: 100%;
+    height: 100px;
+    background: #121530;
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    color: var(--secondary-color);
+    padding: 10px;
+    font-size: 1rem;
+    resize: none;
+    box-shadow: 0 0 10px var(--primary-color);
+}
+
+/* Liste déroulante */
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #121530;
+    color: var(--secondary-color);
+    font-size: 1rem;
+    box-shadow: 0 0 10px var(--highlight-color);
+}
+
+/* Bouton */
+button {
+    padding: 10px 20px;
+    background: var(--primary-color);
+    color: var(--background-color);
+    border: none;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    box-shadow: 0 0 15px var(--primary-color), 0 0 30px var(--highlight-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px var(--highlight-color), 0 0 40px var(--primary-color);
+}
+
+/* Texte de confirmation */
+p {
+    font-size: 1.2rem;
+    text-align: center;
+    color: var(--highlight-color);
+    margin-top: 20px;
+}
+
+/* Effets supplémentaires pour un look futuriste */
+body::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(20, 255, 236, 0.1), rgba(10, 14, 39, 1));
+    z-index: -1;
+    animation: rotate 10s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}

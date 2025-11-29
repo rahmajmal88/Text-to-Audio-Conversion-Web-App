@@ -1,0 +1,7 @@
+Problème 4 : Assistant conversationnel 
+L'objectif est de développer un assistant vocal qui prend des commandes vocales, les transcrit en texte, 
+analyse les questions ou demandes pour y répondre, et transforme la réponse textuelle en audio. Cet assistant se concentre sur des questions liées à un domaine spécifique au choix (ex : assistance 
+technique, domaine médical, ou autre). 
+Mettre en place un module permettant de : 
+• Conversion du texte en audio  
+• Possibilité de changer la voix à partir d’une liste de voix enregistrées. 

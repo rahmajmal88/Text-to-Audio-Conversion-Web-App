@@ -1,0 +1,24 @@
+def text_to_speech(text, voice_id=0):
+    """Convertir un texte en audio avec une voix spécifique."""
+    set_voice(voice_id)  # Appliquer la voix choisie
+    engine.say(text)  # Ajouter le texte à lire
+    engine.runAndWait()  # Lire le texte
+=================== tjibli runtime erreur
+def text_to_speech(text, voice_id=0):
+    """Convertir un texte en audio avec une voix spécifique."""
+    # Initialiser le moteur à chaque appel pour éviter les conflits de boucle
+    engine = pyttsx3.init()
+    
+    # Configurer la voix choisie
+    voices = engine.getProperty('voices')
+    if voice_id < len(voices):
+        engine.setProperty('voice', voices[voice_id].id)
+    
+    # Lire le texte
+    engine.say(text)
+    engine.runAndWait()  # Exécuter la conversion en audio
+
+    # Libérer les ressources du moteur
+    engine.stop()
+===================== tjibli runtime error zeda
+
